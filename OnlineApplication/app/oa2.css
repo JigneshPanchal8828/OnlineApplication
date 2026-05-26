@@ -1,0 +1,57 @@
+.style1 {font-size: 85%}
+.style3 {font-size: 120%; font-weight:bold}
+fieldset{
+padding:10px;
+margin:0px;
+margin-top:10px;
+display:block;
+width:650px;
+text-align:left;
+}
+img{
+margin:0px;
+margin-right:3px;
+margin-bottom:-4px;
+padding:0px;
+border:none;
+}
+input[type="text"]{
+	width:92%;
+}
+input[type="password"]{
+	width:92%;
+}
+input[type="button"]{
+	width:80px;
+	margin-right:10px;
+}
+input[type="reset"]{
+	width:80px;
+	margin-right:10px;
+}
+input[type="submit"]{
+	width:80px;
+}
+#nfo{
+ text-align:center; 
+ border:1px solid #dddddd; 
+ font-size:85%;
+ background-color:#FFFFCC;
+ position:absolute;
+ left:0px;
+ right:0px;
+ top:0px;
+ padding:1px;
+ margin-bottom:20px;
+}
+#sys{
+position:absolute;
+width:200px;
+right:0px;
+z-index:2;
+text-align:center;
+top:0px;
+margin:0px;
+padding:0px 2px 1px 2px;
+border:1px solid #AAAAAA;
+}

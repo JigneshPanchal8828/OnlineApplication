@@ -1,0 +1,12 @@
+.sidetext{color:#330066;font-size:2em;font-size: 4vw;background-color:#F8F8C4;font-weight:bold;}
+.header{font-size:2em; font-size: 4vw;font-weight:bold;color:#330066;margin:7px 0px 5px 0px;}
+body{font-family:Arial, Helvetica, sans-serif;margin-top:0px;margin-left:0px;margin-bottom:2em;font-size:90%;font-style:normal;color:#444444;background-image:url(../images/lions_logo_watermark.jpg);background-repeat:repeat;}
+h5{color:#000066;font-style:italic;}
+a:hover{color:#0099FF; text-decoration:underline}
+a:active{color:#FF6600;}
+a{color:#3366FF; font-weight:bold}
+.lnk2{font-size:.9em;color:#3366FF; font-weight:bold}
+.cross{
+color:#999999;
+text-decoration:line-through;
+}

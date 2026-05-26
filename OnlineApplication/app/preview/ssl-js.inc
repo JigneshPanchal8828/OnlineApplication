@@ -1,0 +1,16 @@
+<%
+if (Request.ServerVariables("HTTPS")+"" == "off" ){
+	Response.Redirect("https://" + Request.ServerVariables("HTTP_HOST") + Request.ServerVariables("URL"));
+}%>
+<%
+if (Session("id") == Session.SessionID){
+var objConn = Server.CreateObject("ADODB.Recordset");
+		strSource = "select * from oa_contact where oa_email = '" + Session("email") + "'";
+		objConn.Open( strSource, strConnect);
+if(!objConn.EOF){
+		gname=objConn.Fields("first_name") + " " + objConn.Fields("last_name");
+	}else{
+		gname="";
+	}
+%>
+<%}%>
